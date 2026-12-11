@@ -1,0 +1,11 @@
+sku;producto;categoria;stock;stock_minimo;precio_coste;precio_venta;proveedor
+CAM-001;Camiseta básica blanca;Camisetas;40;15;4.50;12.95;Textiles Norte
+CAM-002;Camiseta básica negra;Camisetas;18;15;4.50;12.95;Textiles Norte
+CAM-003;Camiseta estampada;Camisetas;25;10;6.20;17.95;Textiles Norte
+PAN-001;Vaquero slim azul;Pantalones;22;8;11.00;29.95;Denim Sur
+PAN-002;Pantalón chino beige;Pantalones;9;8;9.50;25.95;Denim Sur
+SUD-001;Sudadera con capucha gris;Sudaderas;14;6;10.80;29.95;Textiles Norte
+SUD-002;Sudadera cuello redondo;Sudaderas;7;6;9.90;25.95;Textiles Norte
+CHA-001;Chaqueta acolchada;Abrigos;6;4;22.00;59.95;Abrigos Express
+ACC-001;Gorro de punto;Accesorios;30;10;2.10;7.95;Complementos Lima
+ACC-002;Bufanda lana;Accesorios;12;8;3.40;12.95;Complementos Lima
